@@ -1,0 +1,26 @@
+# Core
+torch>=2.3.0
+transformers>=4.46.0
+accelerate>=1.0.0
+datasets>=2.14.0
+sentencepiece>=0.2.0
+protobuf
+huggingface-hub>=0.24.0
+
+# Quantization backends (CUDA required for most)
+bitsandbytes>=0.44
+auto-gptq>=0.5
+autoawq>=0.2
+optimum>=1.15
+
+# Quality evaluation
+lm-eval-harness>=0.4.0
+
+# GGUF backends (CPU-friendly)
+llama-cpp-python>=0.2.7   # optional Python fallback for GGUF
+
+# Metrics / plotting
+psutil
+matplotlib
+pandas
+tqdm
