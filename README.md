@@ -1,9 +1,8 @@
+<h1 align="center">QuantBench</h1>
+
 <p align="center">
   <img src="assets/hero.svg" alt="QuantBench banner — a dense 16-bit model compressing to a ~4-bit model beside a size-vs-quality Pareto chart" width="100%">
 </p>
-
-<h1 align="center">QuantBench</h1>
-
 <p align="center">
   <strong>Smaller. Faster. Still smart?</strong><br>
   A benchmark harness that puts every LLM quantization variant on the same scale —
